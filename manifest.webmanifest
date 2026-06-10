@@ -1,0 +1,12 @@
+{
+  "name": "Defensor do Firewall",
+  "short_name": "Defensor do Firewall",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
